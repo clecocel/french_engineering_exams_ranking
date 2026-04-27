@@ -126,9 +126,11 @@ SCHOOLS: list[SchoolMatcher] = [
     ),
     SchoolMatcher(
         label="ENSAE Paris",
-        # 2005, 2006, 2008 ENSAE was its own concours ("CONCOURS ENSAE
-        # STATISTIQUE"); 2016+ it joined Mines-Ponts.
-        section=re.compile(r"mines[\s\-]*ponts|ensae", re.I),
+        # ENSAE joined the Mines-Ponts banque in 2010. Before that the school
+        # recruited via its own "CONCOURS ENSAE STATISTIQUE" — those rows are
+        # not comparable (different concours, different ranking) and we drop
+        # them by restricting the section match to Mines-Ponts.
+        section=re.compile(r"mines[\s\-]*ponts", re.I),
         row=re.compile(r"\bensae\b", re.I),
     ),
 ]

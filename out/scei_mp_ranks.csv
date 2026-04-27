@@ -269,7 +269,7 @@ year,school,row_school,section,last_called,rg_median,rg_mean,url
 2009,ENSTA Paris,ENSTA ParisTech,CONCOURS COMMUN MINES-PONTS,751,,,https://www.scei-concours.fr/statistiques/stat2009/mp.html
 2009,Télécom Paris,Télécom ParisTech,CONCOURS COMMUN MINES-PONTS,647,,,https://www.scei-concours.fr/statistiques/stat2009/mp.html
 2009,ISAE-SUPAERO,ISAE - SUPAERO Toulouse,CONCOURS COMMUN MINES-PONTS,835,,,https://www.scei-concours.fr/statistiques/stat2009/mp.html
-2009,ENSAE Paris,ENSAE Paris Tech,CONCOURS ENSAE STATISTIQUE,589,,,https://www.scei-concours.fr/statistiques/stat2009/mp.html
+2009,ENSAE Paris,,,,,,https://www.scei-concours.fr/statistiques/stat2009/mp.html
 2008,Polytechnique,ECOLE POLYTECHNIQUE   Info.,CONCOURS ECOLE POLYTECHNIQUE,141,,,https://www.scei-concours.fr/statistiques/stat2008/mp.html
 2008,Polytechnique,ECOLE POLYTECHNIQUE   P&SI,CONCOURS ECOLE POLYTECHNIQUE,90,,,https://www.scei-concours.fr/statistiques/stat2008/mp.html
 2008,ENS Ulm,ENS Ulm  MPI,BANQUE ENS,68,,,https://www.scei-concours.fr/statistiques/stat2008/mp.html
@@ -281,7 +281,7 @@ year,school,row_school,section,last_called,rg_median,rg_mean,url
 2008,ENSTA Paris,Techniques avances,CONCOURS COMMUN MINES-PONTS,794,,,https://www.scei-concours.fr/statistiques/stat2008/mp.html
 2008,Télécom Paris,ENST Cursus Paris,CONCOURS COMMUN MINES-PONTS,621,,,https://www.scei-concours.fr/statistiques/stat2008/mp.html
 2008,ISAE-SUPAERO,ISAE - SUPAERO Toulouse,CONCOURS COMMUN MINES-PONTS,785,,,https://www.scei-concours.fr/statistiques/stat2008/mp.html
-2008,ENSAE Paris,ENSAE Paris Tech,CONCOURS ENSAE STATISTIQUE,467,,,https://www.scei-concours.fr/statistiques/stat2008/mp.html
+2008,ENSAE Paris,,,,,,https://www.scei-concours.fr/statistiques/stat2008/mp.html
 2007,Polytechnique,ECOLE POLYTECHNIQUE   Info.,CONCOURS ECOLE POLYTECHNIQUE,145,,,https://www.scei-concours.fr/statistiques/stat2007/StatSession2007-MP.htm
 2007,Polytechnique,ECOLE POLYTECHNIQUE   P&SI,CONCOURS ECOLE POLYTECHNIQUE,96,,,https://www.scei-concours.fr/statistiques/stat2007/StatSession2007-MP.htm
 2007,ENS Ulm,ENS Ulm  MPI,BANQUE ENS,80,,,https://www.scei-concours.fr/statistiques/stat2007/StatSession2007-MP.htm
@@ -293,7 +293,7 @@ year,school,row_school,section,last_called,rg_median,rg_mean,url
 2007,ENSTA Paris,Techniques avancées,CONCOURS COMMUN MINES-PONTS,766,,,https://www.scei-concours.fr/statistiques/stat2007/StatSession2007-MP.htm
 2007,Télécom Paris,ENST Cursus Paris,CONCOURS COMMUN MINES-PONTS,555,,,https://www.scei-concours.fr/statistiques/stat2007/StatSession2007-MP.htm
 2007,ISAE-SUPAERO,SUPAERO Toulouse,CONCOURS COMMUN MINES-PONTS,697,,,https://www.scei-concours.fr/statistiques/stat2007/StatSession2007-MP.htm
-2007,ENSAE Paris,ENSAE Statistique Malakoff,CONCOURS ENSAE STATISTIQUE,418,,,https://www.scei-concours.fr/statistiques/stat2007/StatSession2007-MP.htm
+2007,ENSAE Paris,,,,,,https://www.scei-concours.fr/statistiques/stat2007/StatSession2007-MP.htm
 2006,Polytechnique,ECOLE POLYTECHNIQUE Info.,CONCOURS ECOLE POLYTECHNIQUE,118,,,https://www.scei-concours.fr/statistiques/stat2006/mp.htm
 2006,Polytechnique,ECOLE POLYTECHNIQUE Info. etranger,CONCOURS ECOLE POLYTECHNIQUE,13,,,https://www.scei-concours.fr/statistiques/stat2006/mp.htm
 2006,Polytechnique,ECOLE POLYTECHNIQUE P&SI,CONCOURS ECOLE POLYTECHNIQUE,90,,,https://www.scei-concours.fr/statistiques/stat2006/mp.htm
@@ -307,7 +307,7 @@ year,school,row_school,section,last_called,rg_median,rg_mean,url
 2006,ENSTA Paris,Techniques avancées,CONCOURS COMMUN MINES-PONTS,690,,,https://www.scei-concours.fr/statistiques/stat2006/mp.htm
 2006,Télécom Paris,ENST Cursus Paris,CONCOURS COMMUN MINES-PONTS,543,,,https://www.scei-concours.fr/statistiques/stat2006/mp.htm
 2006,ISAE-SUPAERO,SUPAERO Toulouse,CONCOURS COMMUN MINES-PONTS,670,,,https://www.scei-concours.fr/statistiques/stat2006/mp.htm
-2006,ENSAE Paris,ENSAE Statistique Malakoff,CONCOURS ENSAE STATISTIQUE,340,,,https://www.scei-concours.fr/statistiques/stat2006/mp.htm
+2006,ENSAE Paris,,,,,,https://www.scei-concours.fr/statistiques/stat2006/mp.htm
 2005,Polytechnique,ECOLE POLYTECHNIQUE Info.,CONCOURS ECOLE POLYTECHNIQUE,128,,,https://www.scei-concours.fr/statistiques/stat2005/recap_concours_mp.htm
 2005,Polytechnique,ECOLE POLYTECHNIQUE Info. etranger,CONCOURS ECOLE POLYTECHNIQUE,8,,,https://www.scei-concours.fr/statistiques/stat2005/recap_concours_mp.htm
 2005,Polytechnique,ECOLE POLYTECHNIQUE P&SI,CONCOURS ECOLE POLYTECHNIQUE,89,,,https://www.scei-concours.fr/statistiques/stat2005/recap_concours_mp.htm
@@ -326,7 +326,7 @@ year,school,row_school,section,last_called,rg_median,rg_mean,url
 2005,ENSTA Paris,Techniques avancées,CONCOURS COMMUN MINES-PONTS,727,,,https://www.scei-concours.fr/statistiques/stat2005/recap_concours_mp.htm
 2005,Télécom Paris,ENST Cursus Paris,CONCOURS COMMUN MINES-PONTS,674,,,https://www.scei-concours.fr/statistiques/stat2005/recap_concours_mp.htm
 2005,ISAE-SUPAERO,SUPAERO Toulouse,CONCOURS COMMUN MINES-PONTS,616,,,https://www.scei-concours.fr/statistiques/stat2005/recap_concours_mp.htm
-2005,ENSAE Paris,ENSAE Statistique Malakoff,CONCOURS ENSAE STATISTIQUE,406,,,https://www.scei-concours.fr/statistiques/stat2005/recap_concours_mp.htm
+2005,ENSAE Paris,,,,,,https://www.scei-concours.fr/statistiques/stat2005/recap_concours_mp.htm
 2004,Polytechnique,Ecole Polytechnique Info. français,CONCOURS ECOLE POLYTECHNIQUE,132,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
 2004,Polytechnique,Ecole Polytechnique S.I. etranger,CONCOURS ECOLE POLYTECHNIQUE,16,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
 2004,Polytechnique,Ecole Polytechnique S.I. français,CONCOURS ECOLE POLYTECHNIQUE,88,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
@@ -346,8 +346,7 @@ year,school,row_school,section,last_called,rg_median,rg_mean,url
 2004,ENSTA Paris,Techniques Avancees,CONC. COMM. MINES-PONTS,687,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
 2004,Télécom Paris,ENST cursus Paris,CONC. COMM. MINES-PONTS,714,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
 2004,ISAE-SUPAERO,SUPAERO,CONC. COMM. MINES-PONTS,553,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
-2004,ENSAE Paris,ENSAE Statistique etranger,CONCOURS ENSAE STATISTIQUE,0,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
-2004,ENSAE Paris,ENSAE Statistique,CONCOURS ENSAE STATISTIQUE,509,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
+2004,ENSAE Paris,,,,,,https://www.scei-concours.fr/statistiques/stat2004/recap_concours_MP2004.html
 2003,Polytechnique,Ecole Polytechnique Info. français,CONCOURS ECOLE POLYTECHNIQUE,135,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
 2003,Polytechnique,Ecole Polytechnique S.I. etranger,CONCOURS ECOLE POLYTECHNIQUE,14,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
 2003,Polytechnique,Ecole Polytechnique S.I. français,CONCOURS ECOLE POLYTECHNIQUE,94,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
@@ -367,8 +366,7 @@ year,school,row_school,section,last_called,rg_median,rg_mean,url
 2003,ENSTA Paris,Techniques Avancees,CONC. COMM. MINES-PONTS,698,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
 2003,Télécom Paris,ENST cursus Paris,CONC. COMM. MINES-PONTS,663,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
 2003,ISAE-SUPAERO,SUPAERO,CONC. COMM. MINES-PONTS,533,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
-2003,ENSAE Paris,ENSAE Statistique,CONCOURS ENSAE STATISTIQUE,145,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
-2003,ENSAE Paris,ENSAE Statistique etranger,CONCOURS ENSAE STATISTIQUE,0,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
+2003,ENSAE Paris,,,,,,https://www.scei-concours.fr/statistiques/stat2003/recap_concours_MP2003.html
 2002,Polytechnique,Ecole Polytechnique Info. français,CONCOURS ECOLE POLYTECHNIQUE,136,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html
 2002,Polytechnique,Ecole Polytechnique S.I. français,CONCOURS ECOLE POLYTECHNIQUE,89,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html
 2002,Polytechnique,Ecole Polytechnique Info. etranger,CONCOURS ECOLE POLYTECHNIQUE,10,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html
@@ -385,5 +383,4 @@ year,school,row_school,section,last_called,rg_median,rg_mean,url
 2002,ENSTA Paris,Techniques Avancees,CONC. COMM. MINES-PONTS,759,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html
 2002,Télécom Paris,ENST cursus Paris,CONC. COMM. MINES-PONTS,645,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html
 2002,ISAE-SUPAERO,SUPAERO Toulouse,CONC. COMM. MINES-PONTS,528,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html
-2002,ENSAE Paris,ENSAE Statistique,CONCOURS ENSAE STATISTIQUE,161,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html
-2002,ENSAE Paris,ENSAE Statistique etranger,CONCOURS ENSAE STATISTIQUE,0,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html
+2002,ENSAE Paris,,,,,,https://www.scei-concours.fr/statistiques/stat2002/recap_concours_MP.html

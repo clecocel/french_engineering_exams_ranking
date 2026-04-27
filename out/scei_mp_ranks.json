@@ -2769,15 +2769,7 @@
     },
     {
       "school": "ENSAE Paris",
-      "matches": [
-        {
-          "row_school": "ENSAE Paris Tech",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 589,
-          "rg_median": null,
-          "rg_mean": null
-        }
-      ]
+      "matches": []
     }
   ],
   "2008": [
@@ -2905,15 +2897,7 @@
     },
     {
       "school": "ENSAE Paris",
-      "matches": [
-        {
-          "row_school": "ENSAE Paris Tech",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 467,
-          "rg_median": null,
-          "rg_mean": null
-        }
-      ]
+      "matches": []
     }
   ],
   "2007": [
@@ -3041,15 +3025,7 @@
     },
     {
       "school": "ENSAE Paris",
-      "matches": [
-        {
-          "row_school": "ENSAE Statistique Malakoff",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 418,
-          "rg_median": null,
-          "rg_mean": null
-        }
-      ]
+      "matches": []
     }
   ],
   "2006": [
@@ -3191,15 +3167,7 @@
     },
     {
       "school": "ENSAE Paris",
-      "matches": [
-        {
-          "row_school": "ENSAE Statistique Malakoff",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 340,
-          "rg_median": null,
-          "rg_mean": null
-        }
-      ]
+      "matches": []
     }
   ],
   "2005": [
@@ -3376,15 +3344,7 @@
     },
     {
       "school": "ENSAE Paris",
-      "matches": [
-        {
-          "row_school": "ENSAE Statistique Malakoff",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 406,
-          "rg_median": null,
-          "rg_mean": null
-        }
-      ]
+      "matches": []
     }
   ],
   "2004": [
@@ -3568,22 +3528,7 @@
     },
     {
       "school": "ENSAE Paris",
-      "matches": [
-        {
-          "row_school": "ENSAE Statistique etranger",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 0,
-          "rg_median": null,
-          "rg_mean": null
-        },
-        {
-          "row_school": "ENSAE Statistique",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 509,
-          "rg_median": null,
-          "rg_mean": null
-        }
-      ]
+      "matches": []
     }
   ],
   "2003": [
@@ -3767,22 +3712,7 @@
     },
     {
       "school": "ENSAE Paris",
-      "matches": [
-        {
-          "row_school": "ENSAE Statistique",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 145,
-          "rg_median": null,
-          "rg_mean": null
-        },
-        {
-          "row_school": "ENSAE Statistique etranger",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 0,
-          "rg_median": null,
-          "rg_mean": null
-        }
-      ]
+      "matches": []
     }
   ],
   "2002": [
@@ -3945,22 +3875,7 @@
     },
     {
       "school": "ENSAE Paris",
-      "matches": [
-        {
-          "row_school": "ENSAE Statistique",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 161,
-          "rg_median": null,
-          "rg_mean": null
-        },
-        {
-          "row_school": "ENSAE Statistique etranger",
-          "section": "CONCOURS ENSAE STATISTIQUE",
-          "last_called": 0,
-          "rg_median": null,
-          "rg_mean": null
-        }
-      ]
+      "matches": []
     }
   ]
 }
