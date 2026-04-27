@@ -20,8 +20,16 @@ EXCLUDE = re.compile(
     re.I,
 )
 
+# Polytechnique recruits MP candidates via two distinct voies:
+#  - Info  (option informatique)
+#  - P&SI  (physique–sciences de l'ingénieur, also written "S.I." in 2002-2007)
+# These have very different cutoffs so we keep them as separate columns.
+X_INFO = re.compile(r"\binfo(rmatique|\.)?\b", re.I)
+X_PSI = re.compile(r"\bp&si\b|\bs\.i\.|\bs\.i\b|\bsi\s+fran[çc]ais|\bsi\s+etranger", re.I)
+
 ALL_SCHOOLS = [
-    "Polytechnique",
+    "Polytechnique Info",
+    "Polytechnique P&SI",
     "ENS Ulm",
     "Centrale Paris / CentraleSupélec",
     "Centrale Lyon",
@@ -34,13 +42,31 @@ ALL_SCHOOLS = [
 ]
 
 
+def classify_x_voie(row_school: str) -> str | None:
+    """Return 'Info' or 'P&SI' for a Polytechnique row, else None.
+    'ECOLE POLYTECHNIQUE' alone (no Info/SI suffix) refers to the
+    interfilière étranger row from 2010-2012 and is not a MP voie."""
+    if X_INFO.search(row_school):
+        return "Info"
+    if X_PSI.search(row_school):
+        return "P&SI"
+    return None
+
+
 def main() -> None:
     rows = list(csv.DictReader((OUT / "scei_mp_ranks.csv").open(encoding="utf-8")))
 
-    # group by (year, school)
+    # group by (year, school) — Polytechnique is split into Info and P&SI keys.
     by_key: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for r in rows:
-        if r["row_school"]:
+        if not r["row_school"]:
+            continue
+        if r["school"] == "Polytechnique":
+            voie = classify_x_voie(r["row_school"])
+            if voie is None:
+                continue  # skip the interfilière étranger row
+            by_key[(r["year"], f"Polytechnique {voie}")].append(r)
+        else:
             by_key[(r["year"], r["school"])].append(r)
 
     headline_last: dict[tuple[str, str], int | None] = {}

@@ -1,25 +1,25 @@
-year,Polytechnique,Polytechnique (metric),ENS Ulm,ENS Ulm (metric),Centrale Paris / CentraleSupélec,Centrale Paris / CentraleSupélec (metric),Centrale Lyon,Centrale Lyon (metric),Mines Paris,Mines Paris (metric),Ponts et Chaussées,Ponts et Chaussées (metric),ENSTA Paris,ENSTA Paris (metric),Télécom Paris,Télécom Paris (metric),ISAE-SUPAERO,ISAE-SUPAERO (metric),ENSAE Paris,ENSAE Paris (metric)
-2025,66,rg médian,35,rg médian,340,rg médian,665,rg médian,110,rg médian,456,rg médian,645,rg médian,773,rg médian,689,rg médian,863,rg médian
-2024,67,rg médian,28,rg médian,339,rg médian,669,rg médian,101,rg médian,416,rg médian,612,rg médian,677,rg médian,642,rg médian,925,rg médian
-2023,67,rg médian,39,rg médian,383,rg médian,727,rg médian,130,rg médian,478,rg médian,738,rg médian,623,rg médian,749,rg médian,939,rg médian
-2022,77,rg médian,28,rg médian,395,rg médian,805,rg médian,189,rg médian,541,rg médian,892,rg médian,636,rg médian,789,rg médian,1038,rg médian
-2021,81,rg médian,35,rg médian,415,rg médian,816,rg médian,192,rg médian,554,rg médian,885,rg médian,703,rg médian,652,rg médian,1016,rg médian
-2020,82,rg médian,35,rg médian,412,rg médian,819,rg médian,194,rg médian,574,rg médian,964,rg médian,725,rg médian,766,rg médian,1043,rg médian
-2019,80,rg médian,37,rg médian,378,rg médian,745,rg médian,148,rg médian,468,rg médian,890,rg médian,658,rg médian,637,rg médian,1019,rg médian
-2018,78,rg médian,34,rg médian,379,rg médian,689,rg médian,147,rg médian,482,rg médian,800,rg médian,663,rg médian,691,rg médian,976,rg médian
-2017,135,dernier appelé,59,dernier appelé,404,dernier appelé,876,dernier appelé,216,dernier appelé,517,dernier appelé,876,dernier appelé,894,dernier appelé,817,dernier appelé,1063,dernier appelé
-2016,136,dernier appelé,87,dernier appelé,408,dernier appelé,856,dernier appelé,220,dernier appelé,511,dernier appelé,811,dernier appelé,917,dernier appelé,789,dernier appelé,1051,dernier appelé
-2015,132,dernier appelé,81,dernier appelé,385,dernier appelé,869,dernier appelé,208,dernier appelé,394,dernier appelé,734,dernier appelé,818,dernier appelé,796,dernier appelé,993,dernier appelé
-2014,141,dernier appelé,74,dernier appelé,383,dernier appelé,841,dernier appelé,236,dernier appelé,466,dernier appelé,780,dernier appelé,786,dernier appelé,737,dernier appelé,1030,dernier appelé
-2013,136,dernier appelé,68,dernier appelé,370,dernier appelé,847,dernier appelé,216,dernier appelé,403,dernier appelé,790,dernier appelé,690,dernier appelé,753,dernier appelé,994,dernier appelé
-2012,150,dernier appelé,63,dernier appelé,341,dernier appelé,835,dernier appelé,185,dernier appelé,383,dernier appelé,668,dernier appelé,581,dernier appelé,721,dernier appelé,905,dernier appelé
-2011,124,dernier appelé,80,dernier appelé,383,dernier appelé,825,dernier appelé,209,dernier appelé,405,dernier appelé,796,dernier appelé,678,dernier appelé,779,dernier appelé,973,dernier appelé
-2010,130,dernier appelé,76,dernier appelé,386,dernier appelé,811,dernier appelé,190,dernier appelé,371,dernier appelé,794,dernier appelé,681,dernier appelé,809,dernier appelé,934,dernier appelé
-2009,135,dernier appelé,59,dernier appelé,373,dernier appelé,800,dernier appelé,180,dernier appelé,380,dernier appelé,751,dernier appelé,647,dernier appelé,835,dernier appelé,589,dernier appelé
-2008,141,dernier appelé,68,dernier appelé,400,dernier appelé,771,dernier appelé,153,dernier appelé,375,dernier appelé,794,dernier appelé,621,dernier appelé,785,dernier appelé,467,dernier appelé
-2007,145,dernier appelé,80,dernier appelé,373,dernier appelé,762,dernier appelé,181,dernier appelé,354,dernier appelé,766,dernier appelé,555,dernier appelé,697,dernier appelé,418,dernier appelé
-2006,118,dernier appelé,78,dernier appelé,350,dernier appelé,755,dernier appelé,168,dernier appelé,357,dernier appelé,690,dernier appelé,543,dernier appelé,670,dernier appelé,340,dernier appelé
-2005,128,dernier appelé,60,dernier appelé,378,dernier appelé,731,dernier appelé,200,dernier appelé,375,dernier appelé,727,dernier appelé,674,dernier appelé,616,dernier appelé,406,dernier appelé
-2004,132,dernier appelé,64,dernier appelé,385,dernier appelé,727,dernier appelé,194,dernier appelé,349,dernier appelé,687,dernier appelé,714,dernier appelé,553,dernier appelé,509,dernier appelé
-2003,135,dernier appelé,62,dernier appelé,369,dernier appelé,735,dernier appelé,211,dernier appelé,365,dernier appelé,698,dernier appelé,663,dernier appelé,533,dernier appelé,145,dernier appelé
-2002,136,dernier appelé,61,dernier appelé,399,dernier appelé,744,dernier appelé,210,dernier appelé,496,dernier appelé,759,dernier appelé,645,dernier appelé,528,dernier appelé,161,dernier appelé
+year,Polytechnique Info,Polytechnique Info (metric),Polytechnique P&SI,Polytechnique P&SI (metric),ENS Ulm,ENS Ulm (metric),Centrale Paris / CentraleSupélec,Centrale Paris / CentraleSupélec (metric),Centrale Lyon,Centrale Lyon (metric),Mines Paris,Mines Paris (metric),Ponts et Chaussées,Ponts et Chaussées (metric),ENSTA Paris,ENSTA Paris (metric),Télécom Paris,Télécom Paris (metric),ISAE-SUPAERO,ISAE-SUPAERO (metric),ENSAE Paris,ENSAE Paris (metric)
+2025,66,rg médian,44,rg médian,35,rg médian,340,rg médian,665,rg médian,110,rg médian,456,rg médian,645,rg médian,773,rg médian,689,rg médian,863,rg médian
+2024,67,rg médian,45,rg médian,28,rg médian,339,rg médian,669,rg médian,101,rg médian,416,rg médian,612,rg médian,677,rg médian,642,rg médian,925,rg médian
+2023,67,rg médian,42,rg médian,39,rg médian,383,rg médian,727,rg médian,130,rg médian,478,rg médian,738,rg médian,623,rg médian,749,rg médian,939,rg médian
+2022,77,rg médian,46,rg médian,28,rg médian,395,rg médian,805,rg médian,189,rg médian,541,rg médian,892,rg médian,636,rg médian,789,rg médian,1038,rg médian
+2021,81,rg médian,46,rg médian,35,rg médian,415,rg médian,816,rg médian,192,rg médian,554,rg médian,885,rg médian,703,rg médian,652,rg médian,1016,rg médian
+2020,82,rg médian,48,rg médian,35,rg médian,412,rg médian,819,rg médian,194,rg médian,574,rg médian,964,rg médian,725,rg médian,766,rg médian,1043,rg médian
+2019,80,rg médian,46,rg médian,37,rg médian,378,rg médian,745,rg médian,148,rg médian,468,rg médian,890,rg médian,658,rg médian,637,rg médian,1019,rg médian
+2018,78,rg médian,49,rg médian,34,rg médian,379,rg médian,689,rg médian,147,rg médian,482,rg médian,800,rg médian,663,rg médian,691,rg médian,976,rg médian
+2017,135,dernier appelé,95,dernier appelé,59,dernier appelé,404,dernier appelé,876,dernier appelé,216,dernier appelé,517,dernier appelé,876,dernier appelé,894,dernier appelé,817,dernier appelé,1063,dernier appelé
+2016,136,dernier appelé,89,dernier appelé,87,dernier appelé,408,dernier appelé,856,dernier appelé,220,dernier appelé,511,dernier appelé,811,dernier appelé,917,dernier appelé,789,dernier appelé,1051,dernier appelé
+2015,132,dernier appelé,89,dernier appelé,81,dernier appelé,385,dernier appelé,869,dernier appelé,208,dernier appelé,394,dernier appelé,734,dernier appelé,818,dernier appelé,796,dernier appelé,993,dernier appelé
+2014,141,dernier appelé,90,dernier appelé,74,dernier appelé,383,dernier appelé,841,dernier appelé,236,dernier appelé,466,dernier appelé,780,dernier appelé,786,dernier appelé,737,dernier appelé,1030,dernier appelé
+2013,136,dernier appelé,90,dernier appelé,68,dernier appelé,370,dernier appelé,847,dernier appelé,216,dernier appelé,403,dernier appelé,790,dernier appelé,690,dernier appelé,753,dernier appelé,994,dernier appelé
+2012,150,dernier appelé,88,dernier appelé,63,dernier appelé,341,dernier appelé,835,dernier appelé,185,dernier appelé,383,dernier appelé,668,dernier appelé,581,dernier appelé,721,dernier appelé,905,dernier appelé
+2011,124,dernier appelé,91,dernier appelé,80,dernier appelé,383,dernier appelé,825,dernier appelé,209,dernier appelé,405,dernier appelé,796,dernier appelé,678,dernier appelé,779,dernier appelé,973,dernier appelé
+2010,130,dernier appelé,85,dernier appelé,76,dernier appelé,386,dernier appelé,811,dernier appelé,190,dernier appelé,371,dernier appelé,794,dernier appelé,681,dernier appelé,809,dernier appelé,934,dernier appelé
+2009,135,dernier appelé,87,dernier appelé,59,dernier appelé,373,dernier appelé,800,dernier appelé,180,dernier appelé,380,dernier appelé,751,dernier appelé,647,dernier appelé,835,dernier appelé,589,dernier appelé
+2008,141,dernier appelé,90,dernier appelé,68,dernier appelé,400,dernier appelé,771,dernier appelé,153,dernier appelé,375,dernier appelé,794,dernier appelé,621,dernier appelé,785,dernier appelé,467,dernier appelé
+2007,145,dernier appelé,96,dernier appelé,80,dernier appelé,373,dernier appelé,762,dernier appelé,181,dernier appelé,354,dernier appelé,766,dernier appelé,555,dernier appelé,697,dernier appelé,418,dernier appelé
+2006,118,dernier appelé,90,dernier appelé,78,dernier appelé,350,dernier appelé,755,dernier appelé,168,dernier appelé,357,dernier appelé,690,dernier appelé,543,dernier appelé,670,dernier appelé,340,dernier appelé
+2005,128,dernier appelé,89,dernier appelé,60,dernier appelé,378,dernier appelé,731,dernier appelé,200,dernier appelé,375,dernier appelé,727,dernier appelé,674,dernier appelé,616,dernier appelé,406,dernier appelé
+2004,132,dernier appelé,88,dernier appelé,64,dernier appelé,385,dernier appelé,727,dernier appelé,194,dernier appelé,349,dernier appelé,687,dernier appelé,714,dernier appelé,553,dernier appelé,509,dernier appelé
+2003,135,dernier appelé,94,dernier appelé,62,dernier appelé,369,dernier appelé,735,dernier appelé,211,dernier appelé,365,dernier appelé,698,dernier appelé,663,dernier appelé,533,dernier appelé,145,dernier appelé
+2002,136,dernier appelé,89,dernier appelé,61,dernier appelé,399,dernier appelé,744,dernier appelé,210,dernier appelé,496,dernier appelé,759,dernier appelé,645,dernier appelé,528,dernier appelé,161,dernier appelé
