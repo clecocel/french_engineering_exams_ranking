@@ -1,0 +1,32 @@
+year,school,school_raw,filiere_voie,places,inscrits,integres,rang_median,selectivite_mediane,rdi,selectivite,source,source_url
+2025,Polytechnique,ECOLE POLYTECHNIQUE Info.,MP - voie Info,87,732,87,66,9.0%,112,15.3%,loic.website (cite "rapports des concours notamment Polytechnique"),https://loic.website/CPGE/
+2024,Polytechnique,ECOLE POLYTECHNIQUE Info.,MP - voie Info,86,767,86,67,8.7%,122,15.9%,loic.website,https://loic.website/CPGE/
+2023,Polytechnique,ECOLE POLYTECHNIQUE Info.,MP - voie Info,86,808,89,67,8.3%,128,15.8%,loic.website,https://loic.website/CPGE/
+2022,Polytechnique,ECOLE POLYTECHNIQUE Info.,MP - voie Info,105,823,105,77,9.4%,140,17.0%,loic.website,https://loic.website/CPGE/
+2021,Polytechnique,ECOLE POLYTECHNIQUE Info.,MP - voie Info,105,809,105,81,10.0%,156,19.3%,loic.website,https://loic.website/CPGE/
+2020,Polytechnique,ECOLE POLYTECHNIQUE Info.,MP - voie Info,102,887,102,82,9.2%,145,16.3%,loic.website,https://loic.website/CPGE/
+2019,Polytechnique,ECOLE POLYTECHNIQUE Info.,MP - voie Info,102,861,102,77,8.9%,144,16.7%,loic.website,https://loic.website/CPGE/
+2018,Polytechnique,ECOLE POLYTECHNIQUE Info.,MP - voie Info,103,857,103,78,9.1%,147,17.2%,loic.website,https://loic.website/CPGE/
+2025,Polytechnique,ECOLE POLYTECHNIQUE P&SI,MP - voie P&SI,77,982,77,44,4.5%,88,9.0%,loic.website,https://loic.website/CPGE/
+2024,Polytechnique,ECOLE POLYTECHNIQUE P&SI,MP - voie P&SI,78,889,78,45,5.1%,85,9.6%,loic.website,https://loic.website/CPGE/
+2023,Polytechnique,ECOLE POLYTECHNIQUE P&SI,MP - voie P&SI,77,806,79,42,5.2%,82,10.2%,loic.website,https://loic.website/CPGE/
+2022,Polytechnique,ECOLE POLYTECHNIQUE P&SI,MP - voie P&SI,82,808,82,46,5.7%,87,10.8%,loic.website,https://loic.website/CPGE/
+2021,Polytechnique,ECOLE POLYTECHNIQUE P&SI,MP - voie P&SI,80,771,80,46,6.0%,86,11.2%,loic.website,https://loic.website/CPGE/
+2020,Polytechnique,ECOLE POLYTECHNIQUE P&SI,MP - voie P&SI,80,820,80,48,5.9%,91,11.1%,loic.website,https://loic.website/CPGE/
+2019,Polytechnique,ECOLE POLYTECHNIQUE P&SI,MP - voie P&SI,81,767,81,46,6.0%,88,11.5%,loic.website,https://loic.website/CPGE/
+2018,Polytechnique,ECOLE POLYTECHNIQUE P&SI,MP - voie P&SI,81,772,81,49,6.3%,94,12.2%,loic.website,https://loic.website/CPGE/
+2025,ENS Ulm,ENS Ulm,MP/MPI (filière merged in 2023),38,2362,38,35,1.5%,63,2.7%,loic.website,https://loic.website/CPGE/
+2024,ENS Ulm,ENS Ulm,MP/MPI (filière merged in 2023),35,2170,35,28,1.3%,67,3.1%,loic.website,https://loic.website/CPGE/
+2023,ENS Ulm,ENS Ulm,MP/MPI (filière merged in 2023),35,1984,35,39,2.0%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2022,ENS Ulm,ENS Ulm MPI,MPI (sous-filière de MP),35,1879,35,28,1.5%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2021,ENS Ulm,ENS Ulm MPI,MPI (sous-filière de MP),38,1800,38,35,1.9%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2020,ENS Ulm,ENS Ulm MPI,MPI (sous-filière de MP),40,1840,40,35,1.9%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2019,ENS Ulm,ENS Ulm MPI,MPI (sous-filière de MP),38,1720,38,36,2.1%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2018,ENS Ulm,ENS Ulm MPI,MPI (sous-filière de MP),38,1694,38,34,2.0%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2024,ENS Ulm,ENS Ulm Info.,Info (sous-filière de MP),7,147,7,4,2.7%,7,4.8%,loic.website,https://loic.website/CPGE/
+2023,ENS Ulm,ENS Ulm Info.,Info (sous-filière de MP),7,181,7,6,3.3%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2022,ENS Ulm,ENS Ulm Info.,Info (sous-filière de MP),15,290,15,8,2.8%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2021,ENS Ulm,ENS Ulm Info.,Info (sous-filière de MP),13,327,13,8,2.4%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2020,ENS Ulm,ENS Ulm Info.,Info (sous-filière de MP),16,374,16,9,2.4%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2019,ENS Ulm,ENS Ulm Info.,Info (sous-filière de MP),13,341,13,13,3.8%,,,loic.website (RDI not published),https://loic.website/CPGE/
+2018,ENS Ulm,ENS Ulm Info.,Info (sous-filière de MP),13,362,13,12,3.3%,,,loic.website (RDI not published),https://loic.website/CPGE/

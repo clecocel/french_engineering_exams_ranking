@@ -1,0 +1,54 @@
+year,school,school_raw,filiere,nbre,rpi,rdi,source_pdf,source_table
+2025,Mines Paris,Mines Paris,MP,49,2,177,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,Ponts et Chaussées,Ponts et Chaussées,MP,84,180,605,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,ISAE-SUPAERO,ISAE SUPAERO,MP,59,103,843,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,Télécom Paris,Télécom Paris,MP,74,181,906,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,Télécom Paris (App.),Télécom Paris-App.,MP,1,909,909,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,ENSTA Paris,ENSTA Paris,MP,54,230,770,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,ENSTA Paris (App.),ENSTA Paris-App.,MP,1,771,771,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,Mines Nancy,Mines de Nancy,MP,41,839,1094,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,Mines Saint-Étienne,Mines St Etienne,MP,37,685,1500,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,IMT Atlantique,IMT Atl.,MP,80,900,1449,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2025,ENSAE Paris,ENSAE Paris,MP,52,182,968,BILAN-2025-VP-03-12-2025.pdf,Tableau 50
+2024,Mines Paris,Mines Paris,MP,53,11,163,BILAN-2024-VP.pdf,Tableau 47
+2024,Ponts et Chaussées,Ponts ParisTech,MP,80,168,618,BILAN-2024-VP.pdf,Tableau 47
+2024,ISAE-SUPAERO,ISAE SUPAERO,MP,55,97,905,BILAN-2024-VP.pdf,Tableau 47
+2024,Télécom Paris,Télécom Paris,MP,84,205,828,BILAN-2024-VP.pdf,Tableau 47
+2024,Télécom Paris (App.),Télécom Paris-App.,MP,3,794,890,BILAN-2024-VP.pdf,Tableau 47
+2024,ENSTA Paris,ENSTA Paris,MP,63,187,736,BILAN-2024-VP.pdf,Tableau 47
+2024,ENSTA Paris (App.),ENSTA Paris-App.,MP,1,777,777,BILAN-2024-VP.pdf,Tableau 47
+2024,Mines Nancy,Mines de Nancy,MP,49,393,1174,BILAN-2024-VP.pdf,Tableau 47
+2024,Mines Saint-Étienne,Mines St Etienne,MP,40,869,1536,BILAN-2024-VP.pdf,Tableau 47
+2024,IMT Atlantique,IMT Atl.,MP,82,810,1490,BILAN-2024-VP.pdf,Tableau 47
+2024,ENSAE Paris,ENSAE Paris,MP,60,263,1010,BILAN-2024-VP.pdf,Tableau 47
+2023,Mines Paris,Mines Paris,MP,49,12,207,BILAN-2023.pdf,Tableau 39
+2023,Ponts et Chaussées,Ponts ParisTech,MP,77,217,684,BILAN-2023.pdf,Tableau 39
+2023,ISAE-SUPAERO,ISAE SUPAERO,MP,64,57,936,BILAN-2023.pdf,Tableau 39
+2023,Télécom Paris,Télécom Paris,MP,77,224,810,BILAN-2023.pdf,Tableau 39
+2023,Télécom Paris (App.),Télécom Paris-App.,MP,1,861,861,BILAN-2023.pdf,Tableau 39
+2023,ENSTA Paris,ENSTA Paris,MP,58,260,860,BILAN-2023.pdf,Tableau 39
+2023,ENSTA Paris (App.),ENSTA Paris-App.,MP,2,869,888,BILAN-2023.pdf,Tableau 39
+2023,Mines Nancy,Mines de Nancy,MP,46,455,1194,BILAN-2023.pdf,Tableau 39
+2023,Mines Saint-Étienne,Mines St Etienne,MP,31,862,1541,BILAN-2023.pdf,Tableau 39
+2023,IMT Atlantique,IMT Atl.,MP,94,871,1471,BILAN-2023.pdf,Tableau 39
+2023,ENSAE Paris,ENSAE Paris,MP,50,318,1053,BILAN-2023.pdf,Tableau 39
+2022,Mines Paris,Mines Paris,MP,54,17,254,BILAN-2022.pdf,Tableau 28
+2022,Ponts et Chaussées,Ponts ParisTech,MP,84,263,744,BILAN-2022.pdf,Tableau 28
+2022,ISAE-SUPAERO,ISAE SUPAERO,MP,66,56,984,BILAN-2022.pdf,Tableau 28
+2022,ENSTA Paris,ENSTA Paris,MP,67,391,992,BILAN-2022.pdf,Tableau 28
+2022,ENSTA Paris (App.),ENSTA Paris - App.,MP,1,800,,BILAN-2022.pdf,Tableau 28
+2022,Télécom Paris,Télécom Paris,MP,82,57,879,BILAN-2022.pdf,Tableau 28
+2022,ENSAE Paris,ENSAE Paris,MP,57,535,1177,BILAN-2022.pdf,Tableau 28
+2022,Mines Nancy,Mines de Nancy,MP,52,396,1343,BILAN-2022.pdf,Tableau 28
+2022,Mines Saint-Étienne,Mines St Etienne,MP,42,1146,1653,BILAN-2022.pdf,Tableau 28
+2022,IMT Atlantique,IMT Atl.,MP,94,317,1550,BILAN-2022.pdf,Tableau 28
+2021,Mines Paris,Mines Paris,MP,55,24,290,BILAN-2021-VPublique.pdf,Tableau 24
+2021,Ponts et Chaussées,Ponts ParisTech,MP,83,200,710,BILAN-2021-VPublique.pdf,Tableau 24
+2021,ISAE-SUPAERO,ISAE SUPAERO,MP,70,189,899,BILAN-2021-VPublique.pdf,Tableau 24
+2021,ENSTA Paris,ENSTA Paris,MP,60,355,997,BILAN-2021-VPublique.pdf,Tableau 24
+2021,ENSTA Paris (App.),ENSTA Paris - App.,MP,,,,BILAN-2021-VPublique.pdf,Tableau 24
+2021,Télécom Paris,Télécom Paris,MP,81,166,831,BILAN-2021-VPublique.pdf,Tableau 24
+2021,ENSAE Paris,ENSAE Paris,MP,53,496,1150,BILAN-2021-VPublique.pdf,Tableau 24
+2021,Mines Nancy,Mines de Nancy,MP,50,674,1419,BILAN-2021-VPublique.pdf,Tableau 24
+2021,Mines Saint-Étienne,Mines St Etienne,MP,44,833,1614,BILAN-2021-VPublique.pdf,Tableau 24
+2021,IMT Atlantique,IMT Atl.,MP,89,292,1572,BILAN-2021-VPublique.pdf,Tableau 24
