@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MP — rang du dernier intégré et rang médian par école</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+  <style>
+    :root { --bg: #fafafa; --panel: #f0f0f0; --border: #ddd; --text: #222; --muted: #666; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      margin: 0; padding: 1.5rem 2rem; max-width: 1400px; margin: 0 auto;
+      color: var(--text); background: var(--bg);
+    }
+    h1 { margin: 0 0 0.25rem 0; font-size: 1.35rem; }
+    .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 1rem; }
+    .panel {
+      background: var(--panel); border-radius: 6px; padding: 0.75rem 1rem;
+      margin-bottom: 0.75rem; border: 1px solid var(--border);
+    }
+    .row { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+    .row + .row { margin-top: 0.5rem; }
+    .row strong { font-weight: 600; }
+    label { user-select: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem; }
+    input[type="radio"], input[type="checkbox"] { cursor: pointer; }
+    button {
+      padding: 0.3rem 0.7rem; border: 1px solid #aaa; background: white;
+      border-radius: 3px; cursor: pointer; font-size: 0.82rem;
+    }
+    button:hover { background: #eee; }
+    .schools-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 0.3rem 1rem; margin-top: 0.4rem;
+    }
+    .swatch {
+      display: inline-block; width: 12px; height: 4px; border-radius: 1px;
+      vertical-align: middle;
+    }
+    #chart { width: 100%; height: 620px; background: white; border: 1px solid var(--border); border-radius: 6px; }
+    .meta { color: var(--muted); font-size: 0.78rem; margin-top: 0.5rem; line-height: 1.45; }
+    .meta strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <h1>Rang du dernier intégré — concours filière MP</h1>
+  <div class="subtitle">Évolution annuelle, par école et par concours d'entrée. Cliquer sur une école pour la masquer/afficher.</div>
+
+  <div class="panel">
+    <div class="row">
+      <strong>Métrique</strong>
+      <label><input type="radio" name="metric" value="rdi" checked> Rang du dernier intégré</label>
+      <label><input type="radio" name="metric" value="median"> Rang médian (depuis 2018)</label>
+    </div>
+    <div class="row">
+      <strong>Écoles</strong>
+      <button id="select-all">Tout sélectionner</button>
+      <button id="select-none">Tout masquer</button>
+    </div>
+    <div class="schools-grid" id="schools-grid"></div>
+  </div>
+
+  <div id="chart"></div>
+
+  <p class="meta">
+    <strong>Sources.</strong>
+    SCEI (rang du dernier appelé jusqu'en 2017, rang médian de 2018 à 2025) ;
+    bilans officiels du Concours commun Mines-Ponts (RDI Mines/Ponts/ISAE/Télécom/ENSTA/ENSAE 2021-2025) ;
+    rapports concours Polytechnique et Centrale-Supélec, agrégés par <a href="https://loic.website/CPGE/">loic.website</a> (Polytechnique Info & P&amp;SI 2018-2025, ENS Ulm 2024-2025, Centrale Lyon &amp; CentraleSupélec 2018-2025 avec quelques années non publiées).
+  </p>
+
+  <script>
+  const DATA = /*__DATA__*/null;
+  const SCHOOLS = /*__SCHOOLS__*/null;
+  const COLORS = Object.fromEntries(Object.entries(DATA).map(([n, s]) => [n, s.color]));
+
+  const visible = new Set(SCHOOLS);
+
+  function buildSchoolsGrid() {
+    const grid = document.getElementById('schools-grid');
+    grid.innerHTML = '';
+    for (const name of SCHOOLS) {
+      const label = document.createElement('label');
+      label.innerHTML = `
+        <input type="checkbox" data-school="${name}" ${visible.has(name) ? 'checked' : ''}>
+        <span class="swatch" style="background:${COLORS[name]}"></span>
+        <span>${name}</span>`;
+      grid.appendChild(label);
+    }
+    grid.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.addEventListener('change', e => {
+        const name = e.target.dataset.school;
+        if (e.target.checked) visible.add(name); else visible.delete(name);
+        render();
+      });
+    });
+  }
+
+  function currentMetric() {
+    return document.querySelector('input[name="metric"]:checked').value;
+  }
+
+  function render() {
+    const metric = currentMetric();
+    const traces = [];
+    for (const name of SCHOOLS) {
+      if (!visible.has(name)) continue;
+      const series = DATA[name];
+      const xs = [], ys = [], srcs = [];
+      for (const p of series.points) {
+        const v = p[metric];
+        if (v == null) continue;  // gap in the line
+        xs.push(p.year);
+        ys.push(v);
+        srcs.push(p[metric === 'rdi' ? 'source_rdi' : 'source_median'] || '—');
+      }
+      traces.push({
+        x: xs, y: ys, name, mode: 'lines+markers',
+        line: { color: series.color, width: 2 },
+        marker: { color: series.color, size: 6 },
+        connectgaps: false,
+        customdata: srcs,
+        hovertemplate:
+          '<b>%{fullData.name}</b><br>' +
+          'Année : %{x}<br>' +
+          (metric === 'rdi' ? 'Rang dernier intégré' : 'Rang médian') + ' : %{y}<br>' +
+          'Source : %{customdata}<extra></extra>',
+      });
+    }
+    const layout = {
+      margin: { l: 60, r: 30, t: 30, b: 50 },
+      xaxis: {
+        title: 'Année', tickmode: 'linear', dtick: 1,
+        gridcolor: '#eee', zeroline: false,
+      },
+      yaxis: {
+        title: metric === 'rdi' ? 'Rang du dernier intégré' : 'Rang médian',
+        gridcolor: '#eee', zeroline: false, rangemode: 'tozero',
+      },
+      legend: { orientation: 'v', x: 1.02, y: 1, xanchor: 'left' },
+      hovermode: 'closest',
+      plot_bgcolor: 'white',
+      paper_bgcolor: 'white',
+    };
+    const config = { displayModeBar: true, responsive: true, locale: 'fr' };
+    Plotly.react('chart', traces, layout, config);
+  }
+
+  document.querySelectorAll('input[name="metric"]').forEach(r =>
+    r.addEventListener('change', render));
+  document.getElementById('select-all').addEventListener('click', () => {
+    SCHOOLS.forEach(s => visible.add(s));
+    document.querySelectorAll('input[type="checkbox"][data-school]')
+      .forEach(cb => cb.checked = true);
+    render();
+  });
+  document.getElementById('select-none').addEventListener('click', () => {
+    visible.clear();
+    document.querySelectorAll('input[type="checkbox"][data-school]')
+      .forEach(cb => cb.checked = false);
+    render();
+  });
+
+  buildSchoolsGrid();
+  render();
+  </script>
+</body>
+</html>
