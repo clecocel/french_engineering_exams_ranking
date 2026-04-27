@@ -1,0 +1,3966 @@
+{
+  "2025": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 66,
+          "rg_mean": 62
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 44,
+          "rg_mean": 45
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   (MP,MPI,PCI,PSI,PT,BCPST)",
+          "section": "Concours ECOLE POLYTECHNIQUE Etr.",
+          "last_called": null,
+          "rg_median": 27,
+          "rg_mean": 26
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 35,
+          "rg_mean": 34
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CentraleSupélec - Ingénieur généraliste - statut apprenti - campus de Metz",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 670,
+          "rg_mean": 662
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur généraliste - statut apprenti - campus de Rennes",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 629,
+          "rg_mean": 648
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur généraliste - statut étudiant – campus de Paris-Saclay",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 340,
+          "rg_mean": 325
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur de spécialité Informatique - campus de Metz",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 687,
+          "rg_mean": 644
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur de spécialité Physique - campus de Metz",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 734,
+          "rg_mean": 712
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur de spécialité Cybersécurité - campus de Rennes",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 846,
+          "rg_mean": 789
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur de spécialité Electronique - campus de Rennes/Paris-Saclay",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 679,
+          "rg_mean": 631
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur de spécialité Énergie – Génie électrique - campus de Rennes",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 743,
+          "rg_mean": 651
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur de spécialité Systèmes Numériques - campus de Rennes",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 800,
+          "rg_mean": 769
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant - étr.",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 20,
+          "rg_mean": 20
+        },
+        {
+          "row_school": "CentraleSupélec - Ingénieur généraliste - statut étudiant – campus de Paris-Saclay  - CI",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 29,
+          "rg_mean": 27
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "Centrale Lyon",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 665,
+          "rg_mean": 658
+        },
+        {
+          "row_school": "Centrale Lyon  - CI",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 57,
+          "rg_mean": 56
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 110,
+          "rg_mean": 105
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ecole Nationale des Ponts et Chaussées",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 456,
+          "rg_mean": 429
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 645,
+          "rg_mean": 601
+        },
+        {
+          "row_school": "ENSTA Paris - apprentissage",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 771,
+          "rg_mean": 771
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM Paris - Apprentissage",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 909,
+          "rg_mean": 909
+        },
+        {
+          "row_school": "TELECOM Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 773,
+          "rg_mean": 700
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 689,
+          "rg_mean": 604
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 863,
+          "rg_mean": 815
+        }
+      ]
+    }
+  ],
+  "2024": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 67,
+          "rg_mean": 67
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 45,
+          "rg_mean": 44
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   (MP,MPI,PCI,PSI,PT,BCPST)",
+          "section": "Concours ECOLE POLYTECHNIQUE Etr.",
+          "last_called": null,
+          "rg_median": 25,
+          "rg_mean": 25
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 28,
+          "rg_mean": 31
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 4,
+          "rg_mean": 4
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CentraleSupélec - cursus apprenti - Campus Metz",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 697,
+          "rg_mean": 679
+        },
+        {
+          "row_school": "CentraleSupélec - cursus apprenti - Campus Rennes",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 599,
+          "rg_mean": 600
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 339,
+          "rg_mean": 325
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant - étr.",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 19,
+          "rg_mean": 18
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant  - CI",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 31,
+          "rg_mean": 29
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "Centrale Lyon",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 669,
+          "rg_mean": 672
+        },
+        {
+          "row_school": "Centrale Lyon  - CI",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 67,
+          "rg_mean": 66
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 101,
+          "rg_mean": 98
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 416,
+          "rg_mean": 417
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 612,
+          "rg_mean": 556
+        },
+        {
+          "row_school": "ENSTA Paris - apprentissage",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 777,
+          "rg_mean": 777
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 677,
+          "rg_mean": 630
+        },
+        {
+          "row_school": "TELECOM Paris - Apprentissage",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 829,
+          "rg_mean": 838
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 642,
+          "rg_mean": 618
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 925,
+          "rg_mean": 881
+        }
+      ]
+    }
+  ],
+  "2023": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 67,
+          "rg_mean": 66
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 42,
+          "rg_mean": 42
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 39,
+          "rg_mean": 39
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 6,
+          "rg_mean": 5
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CentraleSupélec - cursus apprenti - Campus Metz",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 422,
+          "rg_mean": 422
+        },
+        {
+          "row_school": "CentraleSupélec - cursus apprenti - Campus Rennes",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 645,
+          "rg_mean": 678
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 383,
+          "rg_mean": 353
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant - étr.",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 26,
+          "rg_mean": 26
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant  - CI",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 29,
+          "rg_mean": 27
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "Centrale Lyon",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 727,
+          "rg_mean": 706
+        },
+        {
+          "row_school": "Centrale Lyon  - CI",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 51,
+          "rg_mean": 53
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 130,
+          "rg_mean": 123
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 478,
+          "rg_mean": 471
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 738,
+          "rg_mean": 690
+        },
+        {
+          "row_school": "ENSTA Paris - apprentissage",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 879,
+          "rg_mean": 879
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 623,
+          "rg_mean": 594
+        },
+        {
+          "row_school": "TELECOM Paris - Apprentissage",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 861,
+          "rg_mean": 861
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 749,
+          "rg_mean": 687
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Paris",
+          "section": "Concours Commun MINES-PONTS",
+          "last_called": null,
+          "rg_median": 939,
+          "rg_mean": 885
+        }
+      ]
+    }
+  ],
+  "2022": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 77,
+          "rg_mean": 75
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 46,
+          "rg_mean": 45
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 28,
+          "rg_mean": 31
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "Banque ECOLE POLYTECHNIQUE - interENS",
+          "last_called": null,
+          "rg_median": 8,
+          "rg_mean": 9
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CentraleSupélec - statut étudiant",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 395,
+          "rg_mean": 388
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant - étr.",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 41,
+          "rg_mean": 39
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant  - CI",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 30,
+          "rg_mean": 29
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 805,
+          "rg_mean": 776
+        },
+        {
+          "row_school": "CENTRALE LYON   - CI",
+          "section": "Banque CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 54,
+          "rg_mean": 54
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 189,
+          "rg_mean": 172
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 541,
+          "rg_mean": 536
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 892,
+          "rg_mean": 845
+        },
+        {
+          "row_school": "ENSTA Paris - apprentissage",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 800,
+          "rg_mean": 800
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 636,
+          "rg_mean": 631
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 789,
+          "rg_mean": 705
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 1038,
+          "rg_mean": 1005
+        }
+      ]
+    }
+  ],
+  "2021": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": null,
+          "rg_median": 81,
+          "rg_mean": 82
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": null,
+          "rg_median": 46,
+          "rg_mean": 45
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": null,
+          "rg_median": 35,
+          "rg_mean": 39
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": null,
+          "rg_median": 8,
+          "rg_mean": 9
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CentraleSupélec - statut étudiant",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 415,
+          "rg_mean": 405
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant - étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 28,
+          "rg_mean": 25
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant  - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 29,
+          "rg_mean": 26
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 816,
+          "rg_mean": 783
+        },
+        {
+          "row_school": "CENTRALE LYON   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 51,
+          "rg_mean": 51
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 192,
+          "rg_mean": 186
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 554,
+          "rg_mean": 526
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 885,
+          "rg_mean": 823
+        },
+        {
+          "row_school": "ENSTA Paris - apprentissage",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 0,
+          "rg_mean": 0
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 703,
+          "rg_mean": 625
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 652,
+          "rg_mean": 631
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 1016,
+          "rg_mean": 955
+        }
+      ]
+    }
+  ],
+  "2020": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": null,
+          "rg_median": 82,
+          "rg_mean": 80
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": null,
+          "rg_median": 48,
+          "rg_mean": 48
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": null,
+          "rg_median": 35,
+          "rg_mean": 35
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": null,
+          "rg_median": 9,
+          "rg_mean": 9
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CentraleSupélec - statut étudiant",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 412,
+          "rg_mean": 399
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant - étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 33,
+          "rg_mean": 32
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant  - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 20,
+          "rg_mean": 20
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 819,
+          "rg_mean": 811
+        },
+        {
+          "row_school": "CENTRALE LYON   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 41,
+          "rg_mean": 42
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 194,
+          "rg_mean": 181
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 574,
+          "rg_mean": 558
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 964,
+          "rg_mean": 924
+        },
+        {
+          "row_school": "ENSTA Paris - apprentissage",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 1166,
+          "rg_mean": 1166
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM Paris cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 725,
+          "rg_mean": 660
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 766,
+          "rg_mean": 702
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 1043,
+          "rg_mean": 992
+        }
+      ]
+    }
+  ],
+  "2019": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": null,
+          "rg_median": 80,
+          "rg_mean": 77
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": null,
+          "rg_median": 46,
+          "rg_mean": 46
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm MPI",
+          "section": "BANQUE ENS",
+          "last_called": null,
+          "rg_median": 37,
+          "rg_mean": 36
+        },
+        {
+          "row_school": "ENS Ulm Info.",
+          "section": "BANQUE ENS",
+          "last_called": null,
+          "rg_median": 13,
+          "rg_mean": 13
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CentraleSupélec - statut étudiant",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 378,
+          "rg_mean": 362
+        },
+        {
+          "row_school": "CentraleSupélec - statut étudiant étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 44,
+          "rg_mean": 42
+        },
+        {
+          "row_school": "CentraleSupélec - Campus étudiant - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 30,
+          "rg_mean": 26
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 745,
+          "rg_mean": 722
+        },
+        {
+          "row_school": "CENTRALE LYON - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 52,
+          "rg_mean": 51
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 148,
+          "rg_mean": 148
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 468,
+          "rg_mean": 465
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 890,
+          "rg_mean": 828
+        },
+        {
+          "row_school": "ENSTA ParisTech - apprentissage",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 950,
+          "rg_mean": 950
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 658,
+          "rg_mean": 623
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 637,
+          "rg_mean": 607
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 1019,
+          "rg_mean": 991
+        }
+      ]
+    }
+  ],
+  "2018": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": null,
+          "rg_median": 78,
+          "rg_mean": 75
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": null,
+          "rg_median": 49,
+          "rg_mean": 49
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": null,
+          "rg_median": 34,
+          "rg_mean": 37
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": null,
+          "rg_median": 12,
+          "rg_mean": 11
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CentraleSupélec - Campus Gif",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 379,
+          "rg_mean": 362
+        },
+        {
+          "row_school": "CentraleSupélec - Campus Gif - étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 46,
+          "rg_mean": 44
+        },
+        {
+          "row_school": "CentraleSupélec - Campus Gif   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 24,
+          "rg_mean": 23
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 689,
+          "rg_mean": 682
+        },
+        {
+          "row_school": "CENTRALE LYON   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": null,
+          "rg_median": 43,
+          "rg_mean": 43
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 147,
+          "rg_mean": 141
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 482,
+          "rg_mean": 443
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 800,
+          "rg_mean": 772
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 663,
+          "rg_mean": 620
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 691,
+          "rg_mean": 652
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": null,
+          "rg_median": 976,
+          "rg_mean": 943
+        }
+      ]
+    }
+  ],
+  "2017": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 135,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 95,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 59,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 16,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 404,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS - étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 44,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 26,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 876,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE LYON   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 47,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 216,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 517,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 876,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 894,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 817,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 1063,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2016": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 136,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 89,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 87,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 16,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 408,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS - étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 45,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 30,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 856,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE LYON   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 55,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 220,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 511,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 811,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 917,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 789,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 1051,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2015": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 132,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 89,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 81,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 14,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 385,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS - étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 40,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 21,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 869,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE LYON   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 40,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 208,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 394,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 734,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 818,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO (ISAE) Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 796,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 993,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2014": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 141,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 90,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 74,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 10,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 383,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS - étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 52,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 25,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 841,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE LYON   - CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 30,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 236,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 466,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 780,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 786,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO (ISAE) Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 737,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 1030,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2013": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 136,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 90,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 68,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 14,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 370,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS - étr.",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 44,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS -CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 20,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 847,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE LYON -CI",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 29,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 216,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 403,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 790,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 690,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO (ISAE) Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 753,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 994,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2012": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 150,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 33,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 88,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 63,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 12,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 341,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 19,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 835,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 27,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 185,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 383,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 668,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 581,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO (ISAE) Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 721,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 905,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2011": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 124,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 31,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 91,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 80,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 15,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 383,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 825,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 209,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 405,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 796,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 678,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO (ISAE) Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 779,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 973,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2010": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 130,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 85,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 34,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 76,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 10,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 386,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 811,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 190,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "PONTS ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 371,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 794,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "TELECOM ParisTech cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 681,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO (ISAE) Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 809,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 934,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2009": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 135,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 87,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 59,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 8,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 373,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 800,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 180,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ponts et Chaussées",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 380,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "ENSTA ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 751,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "Télécom ParisTech",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 647,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 835,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Paris Tech",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 589,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2008": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 141,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 90,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 68,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 9,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 400,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 771,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 153,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ponts et Chausses",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 375,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "Techniques avances",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 794,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "ENST Cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 621,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "ISAE - SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 785,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Paris Tech",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 467,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2007": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 145,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE   P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 96,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm  MPI",
+          "section": "BANQUE ENS",
+          "last_called": 80,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm  Info.",
+          "section": "BANQUE ENS",
+          "last_called": 11,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 373,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 762,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 181,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ponts et Chaussées",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 354,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "Techniques avancées",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 766,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "ENST Cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 555,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 697,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Statistique Malakoff",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 418,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2006": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 118,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE Info. etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 13,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 90,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE P&SI etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 9,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm MPI",
+          "section": "BANQUE ENS",
+          "last_called": 78,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm Info.",
+          "section": "BANQUE ENS",
+          "last_called": 11,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 350,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 755,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 168,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ponts et Chaussées",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 357,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "Techniques avancées",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 690,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "ENST Cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 543,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 670,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Statistique Malakoff",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 340,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2005": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "ECOLE POLYTECHNIQUE Info.",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 128,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE Info. etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 8,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE P&SI",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 89,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ECOLE POLYTECHNIQUE P&SI etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 16,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm MPI",
+          "section": "BANQUE ENS",
+          "last_called": 60,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm MPI Etranger",
+          "section": "BANQUE ENS",
+          "last_called": 44,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm Info.",
+          "section": "BANQUE ENS",
+          "last_called": 10,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm Info. Etranger",
+          "section": "BANQUE ENS",
+          "last_called": 0,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE PARIS",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 378,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS Etranger",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 22,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE PARIS Cycle International",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 5,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE LYON",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 731,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE LYON Cycle International",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 8,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 200,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ponts et Chaussées",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 375,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "Techniques avancées",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 727,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "ENST Cursus Paris",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 674,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO Toulouse",
+          "section": "CONCOURS COMMUN MINES-PONTS",
+          "last_called": 616,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Statistique Malakoff",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 406,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2004": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "Ecole Polytechnique Info. français",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 132,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique S.I. etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 16,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique S.I. français",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 88,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique Info. etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 9,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm MPI",
+          "section": "BANQUE ENS",
+          "last_called": 64,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm Info",
+          "section": "BANQUE ENS",
+          "last_called": 12,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm Info etranger",
+          "section": "BANQUE ENS",
+          "last_called": 0,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm MPI etranger",
+          "section": "BANQUE ENS",
+          "last_called": 21,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE Paris",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 385,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Paris etranger",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 16,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Paris cycle international",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 12,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Paris handicapés",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 1,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE Lyon",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 727,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Lyon cycle international",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 8,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 194,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ponts et Chaussees",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 349,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "Techniques Avancees",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 687,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "ENST cursus Paris",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 714,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 553,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Statistique etranger",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 0,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENSAE Statistique",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 509,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2003": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "Ecole Polytechnique Info. français",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 135,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique S.I. etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 14,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique S.I. français",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 94,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique Info. etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 6,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS Ulm MPI",
+          "section": "BANQUE ENS",
+          "last_called": 62,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm Info",
+          "section": "BANQUE ENS",
+          "last_called": 12,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm MPI etranger",
+          "section": "BANQUE ENS",
+          "last_called": 0,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS Ulm Info etranger",
+          "section": "BANQUE ENS",
+          "last_called": 11,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE Paris cycle international",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 11,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Paris etranger",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 21,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Paris",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 369,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Paris handicapés",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 1,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE Lyon",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 735,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Lyon cycle international",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 5,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 211,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ponts et Chaussees",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 365,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "Techniques Avancees",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 698,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "ENST cursus Paris",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 663,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 533,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Statistique",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 145,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENSAE Statistique etranger",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 0,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ],
+  "2002": [
+    {
+      "school": "Polytechnique",
+      "matches": [
+        {
+          "row_school": "Ecole Polytechnique Info. français",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 136,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique S.I. français",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 89,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique Info. etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 10,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "Ecole Polytechnique S.I. etranger",
+          "section": "CONCOURS ECOLE POLYTECHNIQUE",
+          "last_called": 24,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENS Ulm",
+      "matches": [
+        {
+          "row_school": "ENS (Paris) MPI",
+          "section": "BANQUE ENS",
+          "last_called": 61,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENS (Paris) INFO",
+          "section": "BANQUE ENS",
+          "last_called": 9,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Paris / CentraleSupélec",
+      "matches": [
+        {
+          "row_school": "CENTRALE Paris",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 399,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Paris etranger",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 17,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Paris cycle international",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 11,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Centrale Lyon",
+      "matches": [
+        {
+          "row_school": "CENTRALE Lyon",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 744,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "CENTRALE Lyon cycle international",
+          "section": "BANQUE CENTRALE-SUPELEC",
+          "last_called": 5,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Mines Paris",
+      "matches": [
+        {
+          "row_school": "MINES Paris",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 210,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Ponts et Chaussées",
+      "matches": [
+        {
+          "row_school": "Ponts et Chaussees",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 496,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSTA Paris",
+      "matches": [
+        {
+          "row_school": "Techniques Avancees",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 759,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "Télécom Paris",
+      "matches": [
+        {
+          "row_school": "ENST cursus Paris",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 645,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ISAE-SUPAERO",
+      "matches": [
+        {
+          "row_school": "SUPAERO Toulouse",
+          "section": "CONC. COMM. MINES-PONTS",
+          "last_called": 528,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    },
+    {
+      "school": "ENSAE Paris",
+      "matches": [
+        {
+          "row_school": "ENSAE Statistique",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 161,
+          "rg_median": null,
+          "rg_mean": null
+        },
+        {
+          "row_school": "ENSAE Statistique etranger",
+          "section": "CONCOURS ENSAE STATISTIQUE",
+          "last_called": 0,
+          "rg_median": null,
+          "rg_mean": null
+        }
+      ]
+    }
+  ]
+}
